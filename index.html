@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KEKO Ahmet İnşaat Malzemeleri | Ana sayfa</title>
+  <meta name="description" content="KEKO Ahmet İnşaat Malzemeleri: çimento, gazbeton, su yalıtımı, taş yünü ve seramik yapıştırıcısı. Final projesi, hazırlayan Mehmet Necati Bayrak.">
+  <meta name="author" content="Mehmet Necati Bayrak">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+
+  <!-- ÜST MENÜ -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="KEKO Ahmet İnşaat ana sayfa">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span class="brand-name">KEKO Ahmet<small>İnşaat Malzemeleri</small></span>
+      </a>
+
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+
+      <nav class="nav" id="menu" aria-label="Ana menü">
+        <a href="index.html" aria-current="page">Ana sayfa</a>
+        <a href="urunler.html">Ürünler</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+
+      <a class="header-call" href="tel:+904120002121">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        0 (412) 000 21 21
+      </a>
+    </div>
+  </header>
+
+  <main id="icerik">
+
+    <!-- SAHNE: tek görsel, yazı görselin boş tarafında -->
+    <section class="hero" aria-labelledby="hero-baslik">
+      <img class="hero-img" src="img/depo.jpg" alt="KEKO deposunun avlusunda paletlere istiflenmiş çimento torbaları, gazbeton bloklar ve taş yünü levhalar" width="1376" height="768">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1 id="hero-baslik" class="rise">Temelden seramiğe, şantiyenin malzemesi tek depoda</h1>
+          <p class="lead rise rise-2">Çimento, gazbeton, su yalıtımı, taş yünü ve seramik yapıştırıcısı. Depodan şantiyenize teslim.</p>
+          <div class="hero-actions rise rise-3">
+            <a class="btn btn-primary" href="urunler.html">
+              Ürünleri incele
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#iletisim">Bize ulaşın</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TANITIM VİDEOSU: 34 saniyelik reklam filmi -->
+    <section class="section video-section" aria-labelledby="video-baslik">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="video-baslik">34 saniyede KEKO Ahmet</h2>
+          <p>Beş ürünümüz, fiyatları ve teslimat bilgisi tek videoda.</p>
+        </div>
+        <div class="video-frame">
+          <video controls preload="metadata" playsinline poster="video/keko-reklam-kapak.jpg" width="1920" height="1080">
+            <source src="video/keko-reklam.mp4" type="video/mp4">
+            Tarayıcınız video oynatmayı desteklemiyor. <a href="video/keko-reklam.mp4">Videoyu indirin</a>.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- AŞAMA ŞEMASI: ürünler yapım sırasına göre, resim ve adı bir arada -->
+    <section class="section" aria-labelledby="asama-baslik">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="asama-baslik">Hangi aşamada hangi malzeme</h2>
+          <p>Bir yapı üç aşamada yükselir. Beş ürünümüzü bu sıraya göre dizdik.</p>
+        </div>
+
+        <ol class="stages">
+          <li class="stage">
+            <span class="stage-marker" aria-hidden="true">1</span>
+            <h3 class="stage-title">Kaba inşaat</h3>
+            <p class="stage-desc">Temel, kolon ve duvarlar</p>
+            <div class="stage-products">
+              <a class="p-card" href="urunler.html#cimento">
+                <img src="img/cimento.jpg" alt="KEKO logolu 50 kg Portland çimento torbası" width="800" height="800" loading="lazy">
+                <div class="p-card-body">
+                  <div class="p-card-name">Portland çimento</div>
+                  <div class="p-card-meta"><span>50 kg torba</span><span class="p-card-price">285 TL</span></div>
+                </div>
+              </a>
+              <a class="p-card" href="urunler.html#gazbeton">
+                <img src="img/gazbeton.jpg" alt="Palet üzerinde streç filmle sarılmış KEKO gazbeton bloklar" width="800" height="800" loading="lazy">
+                <div class="p-card-body">
+                  <div class="p-card-name">Gazbeton blok</div>
+                  <div class="p-card-meta"><span>Adet</span><span class="p-card-price">68 TL</span></div>
+                </div>
+              </a>
+            </div>
+          </li>
+
+          <li class="stage">
+            <span class="stage-marker" aria-hidden="true">2</span>
+            <h3 class="stage-title">Yalıtım</h3>
+            <p class="stage-desc">Suya, sıcağa ve soğuğa karşı</p>
+            <div class="stage-products">
+              <a class="p-card" href="urunler.html#su-yalitim">
+                <img src="img/su-yalitim.jpg" alt="KEKO logolu antrasit kova ve beyaz bidondan oluşan su yalıtım seti" width="800" height="800" loading="lazy">
+                <div class="p-card-body">
+                  <div class="p-card-name">Su yalıtım seti</div>
+                  <div class="p-card-meta"><span>20 kg set</span><span class="p-card-price">1.450 TL</span></div>
+                </div>
+              </a>
+              <a class="p-card" href="urunler.html#tas-yunu">
+                <img src="img/tas-yunu.jpg" alt="Palet üzerinde naylonla paketlenmiş KEKO taş yünü levhalar" width="800" height="800" loading="lazy">
+                <div class="p-card-body">
+                  <div class="p-card-name">Taş yünü levha</div>
+                  <div class="p-card-meta"><span>Paket</span><span class="p-card-price">410 TL</span></div>
+                </div>
+              </a>
+            </div>
+          </li>
+
+          <li class="stage">
+            <span class="stage-marker" aria-hidden="true">3</span>
+            <h3 class="stage-title">İnce işler</h3>
+            <p class="stage-desc">Seramik ve kaplama</p>
+            <div class="stage-products">
+              <a class="p-card" href="urunler.html#seramik">
+                <img src="img/seramik-yapistirici.jpg" alt="KEKO logolu 25 kg seramik yapıştırıcısı torbası, önünde dişli mala ve seramik karolar" width="800" height="800" loading="lazy">
+                <div class="p-card-body">
+                  <div class="p-card-name">Seramik yapıştırıcısı</div>
+                  <div class="p-card-meta"><span>25 kg torba</span><span class="p-card-price">245 TL</span></div>
+                </div>
+              </a>
+            </div>
+          </li>
+        </ol>
+
+        <div class="stages-foot">
+          <a class="btn btn-ghost" href="urunler.html">Teknik özellikler ve teklif listesi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SİPARİŞ BİLGİSİ: üç kısa bilgi, her biri ayrı çerçevede -->
+    <section class="section" style="padding-top:0" aria-labelledby="siparis-baslik">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="siparis-baslik">Sipariş ve teslimat</h2>
+        </div>
+        <div class="facts">
+          <div class="fact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.6a1 1 0 0 0-.2-.6l-3.5-4.4A1 1 0 0 0 17.5 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+            <h3>Şantiyeye teslim</h3>
+            <p>Diyarbakır merkez ve ilçelere kendi kamyonumuzla, paletli teslimat</p>
+          </div>
+          <div class="fact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.7a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7z"/><path d="M12 22V12"/><path d="m3.3 7 8.7 5 8.7-5"/></svg>
+            <h3>Torbadan palete</h3>
+            <p>Tek torba da alırsınız, şantiye için tam palet de</p>
+          </div>
+          <div class="fact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <h3>Hafta içi 08.00–18.00</h3>
+            <p>Cumartesi 08.00–13.00. Pazar günleri depo kapalıdır.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İLETİŞİM: tıklanabilir telefon ve e-posta -->
+    <section class="section contact" id="iletisim" aria-labelledby="iletisim-baslik">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="iletisim-baslik">İletişim</h2>
+          <p>Fiyat ve stok için arayın ya da yazın, aynı gün dönüş yapalım.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div class="label">Telefon</div>
+            <a href="tel:+904120002121">0 (412) 000 21 21</a>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <div class="label">E-posta</div>
+            <a href="mailto:siparis@kekoahmetinsaat.com">siparis@kekoahmetinsaat.com</a>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            <div class="label">Depo</div>
+            <span class="value">Bağlar, Diyarbakır</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ALT BİLGİ: proje sahibi -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Hazırlayan: <strong>Mehmet Necati Bayrak</strong> (öğrenci no: 260051056), BTW1102 Kullanıcı Deneyimi Tasarımı final projesi</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

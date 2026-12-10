@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ürünler | KEKO Ahmet İnşaat Malzemeleri</title>
+  <meta name="description" content="KEKO Ahmet İnşaat ürünleri: teknik özellikler, birim fiyatlar ve teklif listesi.">
+  <meta name="author" content="Mehmet Necati Bayrak">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+
+  <!-- ÜST MENÜ (ana sayfayla aynı) -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="KEKO Ahmet İnşaat ana sayfa">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span class="brand-name">KEKO Ahmet<small>İnşaat Malzemeleri</small></span>
+      </a>
+
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+
+      <nav class="nav" id="menu" aria-label="Ana menü">
+        <a href="index.html">Ana sayfa</a>
+        <a href="urunler.html" aria-current="page">Ürünler</a>
+        <a href="index.html#iletisim">İletişim</a>
+      </nav>
+
+      <a class="header-call" href="tel:+904120002121">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        0 (412) 000 21 21
+      </a>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <div class="wrap">
+
+      <div class="page-head">
+        <h1>Ürünler</h1>
+        <p class="lead">Adedi seçip listeye ekleyin. Toplam tutarı görün, teklifi telefonla isteyin.</p>
+
+        <div class="filters" role="group" aria-label="Kategoriye göre süz">
+          <button class="chip" type="button" data-filter="hepsi" aria-pressed="true">Tümü</button>
+          <button class="chip" type="button" data-filter="kaba" aria-pressed="false">Kaba inşaat</button>
+          <button class="chip" type="button" data-filter="yalitim" aria-pressed="false">Yalıtım</button>
+          <button class="chip" type="button" data-filter="ince" aria-pressed="false">İnce işler</button>
+        </div>
+      </div>
+
+      <div class="catalog">
+
+        <div class="products">
+
+          <!-- 1. ÇİMENTO -->
+          <article class="product" id="cimento" data-cat="kaba" data-name="Portland çimento" data-unit="torba" data-price="285">
+            <div class="product-img">
+              <img src="img/cimento.jpg" alt="KEKO logolu 50 kg Portland çimento torbası" width="800" height="800">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Kaba inşaat</div>
+              <h2>Portland çimento CEM I 42,5 R</h2>
+              <p class="product-desc">Erken dayanımı yüksek çimento. Betonarme, sıva ve şap işlerinde kullanılır.</p>
+              <dl class="specs">
+                <div><dt>Ambalaj</dt><dd>50 kg torba</dd></div>
+                <div><dt>Palette</dt><dd>30 torba</dd></div>
+                <div><dt>Kullanım</dt><dd>Beton, sıva, şap</dd></div>
+                <div><dt>Saklama</dt><dd>Kuru yerde 3 ay</dd></div>
+              </dl>
+              <div class="buy">
+                <div class="price">285 TL <small>/ torba</small></div>
+                <div class="qty">
+                  <button type="button" data-step="-1" aria-label="Azalt">−</button>
+                  <input type="number" min="1" max="999" value="1" inputmode="numeric" aria-label="Portland çimento adedi">
+                  <button type="button" data-step="1" aria-label="Arttır">+</button>
+                </div>
+                <button class="btn btn-primary add" type="button">Listeye ekle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. GAZBETON -->
+          <article class="product" id="gazbeton" data-cat="kaba" data-name="Gazbeton blok" data-unit="adet" data-price="68">
+            <div class="product-img">
+              <img src="img/gazbeton.jpg" alt="Palet üzerinde streç filmle sarılmış KEKO gazbeton bloklar" width="800" height="800" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Kaba inşaat</div>
+              <h2>Gazbeton duvar bloğu</h2>
+              <p class="product-desc">Hafif ve kolay kesilen duvar bloğu. Isıyı tuğladan daha iyi tutar.</p>
+              <dl class="specs">
+                <div><dt>Ölçü</dt><dd>60 × 25 × 15 cm</dd></div>
+                <div><dt>Palette</dt><dd>80 adet</dd></div>
+                <div><dt>Yoğunluk</dt><dd>400 kg/m³</dd></div>
+                <div><dt>Isı iletkenlik</dt><dd>0,11 W/mK</dd></div>
+              </dl>
+              <div class="buy">
+                <div class="price">68 TL <small>/ adet</small></div>
+                <div class="qty">
+                  <button type="button" data-step="-1" aria-label="Azalt">−</button>
+                  <input type="number" min="1" max="999" value="80" inputmode="numeric" aria-label="Gazbeton blok adedi">
+                  <button type="button" data-step="1" aria-label="Arttır">+</button>
+                </div>
+                <button class="btn btn-primary add" type="button">Listeye ekle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. SU YALITIM SETİ -->
+          <article class="product" id="su-yalitim" data-cat="yalitim" data-name="Su yalıtım seti" data-unit="set" data-price="1450">
+            <div class="product-img">
+              <img src="img/su-yalitim.jpg" alt="KEKO logolu antrasit kova ve beyaz bidondan oluşan su yalıtım seti" width="800" height="800" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Yalıtım</div>
+              <h2>Çift bileşenli su yalıtım seti</h2>
+              <p class="product-desc">Toz ve sıvı bileşeni karıştırılıp fırçayla sürülür. Temel, teras ve banyoda su geçirmez bir katman oluşturur.</p>
+              <dl class="specs">
+                <div><dt>Ambalaj</dt><dd>20 kg set</dd></div>
+                <div><dt>Tüketim</dt><dd>3 kg/m² (2 kat)</dd></div>
+                <div><dt>Kullanım</dt><dd>Temel, teras, banyo</dd></div>
+                <div><dt>Kuruma</dt><dd>Katlar arası 4 saat</dd></div>
+              </dl>
+              <div class="buy">
+                <div class="price">1.450 TL <small>/ set</small></div>
+                <div class="qty">
+                  <button type="button" data-step="-1" aria-label="Azalt">−</button>
+                  <input type="number" min="1" max="999" value="1" inputmode="numeric" aria-label="Su yalıtım seti adedi">
+                  <button type="button" data-step="1" aria-label="Arttır">+</button>
+                </div>
+                <button class="btn btn-primary add" type="button">Listeye ekle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. TAŞ YÜNÜ -->
+          <article class="product" id="tas-yunu" data-cat="yalitim" data-name="Taş yünü levha" data-unit="paket" data-price="410">
+            <div class="product-img">
+              <img src="img/tas-yunu.jpg" alt="Palet üzerinde naylonla paketlenmiş KEKO taş yünü levhalar" width="800" height="800" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Yalıtım</div>
+              <h2>Taş yünü levha 5 cm</h2>
+              <p class="product-desc">Duvar ve çatıda ısı ve ses yalıtımı sağlar. Yanmaz.</p>
+              <dl class="specs">
+                <div><dt>Kalınlık</dt><dd>5 cm</dd></div>
+                <div><dt>Pakette</dt><dd>6 levha, 3,6 m²</dd></div>
+                <div><dt>Isı iletkenlik</dt><dd>0,035 W/mK</dd></div>
+                <div><dt>Yangın sınıfı</dt><dd>A1, yanmaz</dd></div>
+              </dl>
+              <div class="buy">
+                <div class="price">410 TL <small>/ paket</small></div>
+                <div class="qty">
+                  <button type="button" data-step="-1" aria-label="Azalt">−</button>
+                  <input type="number" min="1" max="999" value="1" inputmode="numeric" aria-label="Taş yünü paket adedi">
+                  <button type="button" data-step="1" aria-label="Arttır">+</button>
+                </div>
+                <button class="btn btn-primary add" type="button">Listeye ekle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. SERAMİK YAPIŞTIRICISI -->
+          <article class="product" id="seramik" data-cat="ince" data-name="Seramik yapıştırıcısı" data-unit="torba" data-price="245">
+            <div class="product-img">
+              <img src="img/seramik-yapistirici.jpg" alt="KEKO logolu 25 kg seramik yapıştırıcısı torbası, önünde dişli mala ve seramik karolar" width="800" height="800" loading="lazy">
+            </div>
+            <div class="product-body">
+              <div class="product-cat">İnce işler</div>
+              <h2>Esnek seramik yapıştırıcısı C2TE</h2>
+              <p class="product-desc">Esnek ve kaymaz. Büyük ebat seramikte, iç ve dış mekânda kullanılır.</p>
+              <dl class="specs">
+                <div><dt>Ambalaj</dt><dd>25 kg torba</dd></div>
+                <div><dt>Sınıf</dt><dd>C2TE</dd></div>
+                <div><dt>Tüketim</dt><dd>4–5 kg/m²</dd></div>
+                <div><dt>Kullanım</dt><dd>İç ve dış mekân</dd></div>
+              </dl>
+              <div class="buy">
+                <div class="price">245 TL <small>/ torba</small></div>
+                <div class="qty">
+                  <button type="button" data-step="-1" aria-label="Azalt">−</button>
+                  <input type="number" min="1" max="999" value="1" inputmode="numeric" aria-label="Seramik yapıştırıcısı adedi">
+                  <button type="button" data-step="1" aria-label="Arttır">+</button>
+                </div>
+                <button class="btn btn-primary add" type="button">Listeye ekle</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- TEKLİF LİSTESİ -->
+        <aside class="quote" aria-labelledby="teklif-baslik">
+          <h2 id="teklif-baslik">Teklif listesi</h2>
+          <p class="quote-hint">Eklediğiniz ürünler burada toplanır</p>
+          <p class="quote-empty" id="quote-empty">Liste boş. Bir ürünün adedini seçip “Listeye ekle”ye basın.</p>
+          <ul class="quote-list" id="quote-list" aria-live="polite"></ul>
+          <div class="quote-total">
+            <span>Toplam</span>
+            <strong id="quote-total">0 TL</strong>
+          </div>
+          <a class="btn btn-primary" href="tel:+904120002121">Teklifi telefonla iste</a>
+          <p class="quote-note">KDV dahil örnek fiyatlardır. Nakliye ayrıca hesaplanır.</p>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Hazırlayan: <strong>Mehmet Necati Bayrak</strong> (öğrenci no: 260051056), BTW1102 Kullanıcı Deneyimi Tasarımı final projesi</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
